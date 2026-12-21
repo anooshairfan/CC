@@ -1,0 +1,4 @@
+key_name        = "your-aws-keypair-name"
+admin_cidr      = "YOUR_PUBLIC_IP/32"
+deployment_mode = "canary"
+canary_weight   = 1
